@@ -1,0 +1,1 @@
+"""GoMitra backend application package."""
